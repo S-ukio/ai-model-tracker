@@ -6,21 +6,24 @@
   <meta name="theme-color" content="#f7f8f5">
   <link rel="icon" href="data:,">
   <title>AI Model Picker | Role-based recommendations</title>
-  <link rel="stylesheet" href="style.css?v=value-upgrade-1">
+  <link rel="stylesheet" href="style.css?v=zh-toggle-1">
 </head>
 <body>
   <header class="topbar">
     <div class="brand"><span class="brand-mark" aria-hidden="true"></span>AI Model Picker</div>
-    <div class="updated" id="last-update">Loading…</div>
+    <div class="topbar-right">
+      <button class="lang-toggle" id="lang-toggle" type="button">中文</button>
+      <div class="updated" id="last-update">Loading…</div>
+    </div>
   </header>
 
   <main id="app"></main>
 
   <footer class="footer">
-    <span>Evidence first. A recommendation for each kind of work.</span>
+    <span id="footer-tagline">Evidence first. A recommendation for each kind of work.</span>
     <span id="footer-updated"></span>
   </footer>
 
-  <script src="app.js?v=value-upgrade-1"></script>
+  <script src="app.js?v=zh-toggle-1"></script>
 </body>
 </html>
